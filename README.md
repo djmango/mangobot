@@ -38,3 +38,11 @@ how to run mangobot yourself:
 5.	``` { "discordtoken": "your discord bot secret key", "botsudo": "your discord id"} ```
 6.  in your terminal, run `npm install`
 7.  once that completes, run `node --harmony index.js` in your terminal. thats it! your branch of mangobot is now ready for use!
+
+## License
+
+Original project work in this revision is source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
+[Earlier versions](https://github.com/djmango/mangobot/tree/14d3771b21b8c0666894d563fdbbc364e8311aee) retain their original terms. Third-party rights and notices are unchanged.
+
+New original contributions must be offered under MITNC-1.0 unless agreed otherwise in writing. Identify third-party material and its license when submitting.
